@@ -1,0 +1,22 @@
+# Archivos generados que no deben subirse
+*.py
+subir_github.bat
+
+# Android
+.gradle
+/local.properties
+/.idea/caches/build_file_checksums.ser
+/.idea/caches/resolve_models.ser
+/.idea/caches/dependencies_resolve_map.ser
+/.idea/compiler.xml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
